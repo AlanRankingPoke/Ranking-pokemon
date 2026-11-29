@@ -84,22 +84,22 @@ const treinadores = [
   { ...treinador("Sawyer", "Mega Sceptile", 400), posicaoOficial: 28 },
 
   // Jogadores: únicos seis registros com jogador: true.
-  { ...treinador("Bibi", "Charizard", 200, [sprite("Azumarill", "Azulmaril Bibi", ["Azumarill Bibi"]), sprite("Charizard", "Charizard Bibi"), sprite("Pikachu", "Pikachu bibi"), sprite("Quilladin", "Quiladin Bibi"), sprite("Rockruff", "rockruff Bibi"), sprite("Vivillon", "Vivillon Bibi")]), jogador: true, posicaoOficial: 67 },
-  { ...treinador("Hana", "Mega Swampert", 212, [sprite("Mega Swampert", "Mega swampert Hana"), sprite("Scovillain", "scovillain Hana"), sprite("Sylveon", "sylveon Hana"), sprite("Corviknight", "corviknight Hana")]), jogador: true, posicaoOficial: 66 },
-  { ...treinador("Verso", "Mega Typhlosion", 200, [sprite("Donphan", "donphan Verso"), sprite("Typhlosion", "Typlosion Verso"), sprite("Whimsicott", "whimscott Verso", ["whimsicott Verso", "Whimsicott Verso", "Whimscott Verso", "whimscot Verso", "whimsicott verso"]), sprite("Bewear", "Bewear Verso")]), jogador: true, posicaoOficial: 68 },
-  { ...treinador("Hiro", "Greninja", 197, [sprite("Decidueye", "decidueye Hiro"), sprite("Gabite", "Gabite Hiro"), sprite("Greninja", "Greninja Hiro"), sprite("Larvesta", "Larvesta Hiro"), sprite("Metang", "Metang Hiro")]), jogador: true, posicaoOficial: 69 },
+  { ...treinador("Bibi", "Charizard", 200, [sprite("Azumarill", "Azulmaril Bibi", ["Azumarill Bibi"]), sprite("Charizard", "Charizard Bibi"), sprite("Pikachu", "Pikachu bibi"), sprite("Quilladin", "Quiladin Bibi"), sprite("Rockruff", "rockruff Bibi"), sprite("Vivillon", "Vivillon Bibi")]), jogador: true, posicaoOficial: 68 },
+  { ...treinador("Hana", "Mega Swampert", 242, [sprite("Mega Swampert", "Mega swampert Hana"), sprite("Scovillain", "scovillain Hana"), sprite("Sylveon", "sylveon Hana"), sprite("Corviknight", "corviknight Hana")]), jogador: true, posicaoOficial: 59 },
+  { ...treinador("Verso", "Mega Typhlosion", 230, [sprite("Donphan", "donphan Verso"), sprite("Typhlosion", "Typlosion Verso"), sprite("Whimsicott", "whimscott Verso", ["whimsicott Verso", "Whimsicott Verso", "Whimscott Verso", "whimscot Verso", "whimsicott verso"]), sprite("Bewear", "Bewear Verso")]), jogador: true, posicaoOficial: 66 },
+  { ...treinador("Hiro", "Greninja", 227, [sprite("Decidueye", "decidueye Hiro"), sprite("Gabite", "Gabite Hiro"), sprite("Greninja", "Greninja Hiro"), sprite("Larvesta", "Larvesta Hiro"), sprite("Metang", "Metang Hiro")]), jogador: true, posicaoOficial: 67 },
   { ...treinador("Match", "Cinderace", 158, [sprite("Cinderace", "cinderace Match"), sprite("Delphox", "Delphox Match"), sprite("Rotom-Heat", "rotom-heat Match"), sprite("Turtonator", "turtonator Match")]), jogador: true, posicaoOficial: 96 },
   { ...treinador("Kuran", "Feraligatr", 160, [sprite("Bellibolt", "bellibolt Kuran"), sprite("Feraligatr", "Feralighator Kuran"), sprite("Grovyle", "Groavyle Kuran"), sprite("Infernape", "infernape Kuran"), sprite("Noibat", "Noibat Kuran"), sprite("Ursaring", "Ursaring Kuran")]), jogador: true, posicaoOficial: 95 },
 
   // Demais participantes são NPCs.
-  { ...treinador("Bruno suzuky", "Mega Blaziken", 196), imagem: P + "Bruno suzuky.png", posicaoOficial: 70 },
-  { ...treinador("Maya", "Mega Empoleon", 194), imagem: P + "Maya.png", posicaoOficial: 71 },
+  { ...treinador("Bruno suzuky", "Mega Blaziken", 196), imagem: P + "Bruno suzuky.png", posicaoOficial: 69 },
+  { ...treinador("Maya", "Mega Empoleon", 194), imagem: P + "Maya.png", posicaoOficial: 70 },
   { ...treinador("Lumi", "Mega Claydol", 192), imagem: P + "Lumi.png", posicaoOficial: 73 },
   { ...treinador("Hyuuga", "Greninja Hyuuga", 184), imagem: P + "Hyuuga.webp", posicaoOficial: 77 },
   { ...treinador("Arkyn", "Mega Samurott", 181), imagem: P + "Arkyn.webp", posicaoOficial: 79 },
-  { ...treinador("Leon Filho", "Mega Charizard Y", 223), imagem: P + "Leon Filho.png", posicaoOficial: 59 },
-  { ...treinador("Yhgom", "Mega Flygon", 178), imagem: P + "Yhgom.webp", posicaoOficial: 81 },
-  { ...treinador("Liora", "Mega Poliwrath", 167), imagem: P + "Liora.webp", posicaoOficial: 92 },
+  { ...treinador("Leon Filho", "Mega Charizard Y", 193), imagem: P + "Leon Filho.png", posicaoOficial: 71 },
+  { ...treinador("Yhgom", "Mega Flygon", 148), imagem: P + "Yhgom.webp", posicaoOficial: 105 },
+  { ...treinador("Liora", "Mega Poliwrath", 137), imagem: P + "Liora.webp", posicaoOficial: 106 },
   { ...treinador("Ryo", "Mega Lucario", 164), imagem: P + "Ryo.webp", posicaoOficial: 94 },
   { ...treinador("Lucia Stone", "Mega Incineroar", 150), imagem: P + "Lúcia Stone.webp", posicaoOficial: 104 }
 ];
